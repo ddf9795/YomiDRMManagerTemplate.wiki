@@ -24,3 +24,5 @@ This guide also assumes that you already have the necessary accounts already set
 * A [Heroku](https://www.heroku.com/) account.
 * A [MongoDB Atlas](https://www.mongodb.com/) account.
 * A valid credit card (for Heroku billing).
+
+Next: [[Preparing MongoDB|Preparing-MongoDB]]
