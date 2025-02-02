@@ -1,4 +1,4 @@
-Previous: [[Preparing Heroku|Preparing-Heroku]] | Next: TBA
+Previous: [[Preparing Heroku|Preparing-Heroku]] | Next: [[Implementing Into Your Mods|Implementing-Into-Your-Mods]]
 
 1. Import the `project.godot` file located in your forked repository's `frontend-app` folder, using your GodotSteam 3.5.1 editor launcher (which you should have, if you mod _Your Only Move Is HUSTLE_ in any capacity. Your editor should look something like this:
 ![image](https://github.com/user-attachments/assets/784ba0a0-94dc-46d9-8095-ca153217ca2f)
@@ -17,4 +17,4 @@ Previous: [[Preparing Heroku|Preparing-Heroku]] | Next: TBA
 **You have completed configuring the Frontend App.**
 
 
-Previous: [[Preparing Heroku|Preparing-Heroku]] | Next: TBA
+Previous: [[Preparing Heroku|Preparing-Heroku]] | Next: [[Implementing Into Your Mods|Implementing-Into-Your-Mods]]
