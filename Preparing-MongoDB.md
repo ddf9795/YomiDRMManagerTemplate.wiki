@@ -1,3 +1,5 @@
+Previous: [[Home|Home]] | Next: [[Preparing The Web API|Preparing-The-Web-API]]
+
 1. Create a new cluster. Select the **M0** plan so that you are never charged. You should never need more than 512MB of storage for this solution. Give the cluster a recognizable name, if you'd like. Make sure that **Automate security** is *enabled*, and **Preload sample dataset** is *disabled*. Select your desired provider and region, anything will do here. **A region closer to the center of the world, such as N. Virginia, Frankfurt, or Ireland is highly recommended, as that will afford the best average connection speeds across most users.
 ![image](https://github.com/user-attachments/assets/287ad93b-b2ae-46bb-8c94-517ecb82ae44)
 2. When prompted, create a database user. **name it something general, such as "admin", and save the password somewhere safe.** You're going to need it later.
