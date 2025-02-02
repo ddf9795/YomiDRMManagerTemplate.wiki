@@ -1,3 +1,5 @@
+Next: [[Preparing MongoDB|Preparing-MongoDB]]
+
 # A message before we begin
 Properly setting up and using the DRM Manager solution required an advanced understanding of multiple programming languages, and in personal use, a small amount of disposable income. This solution will not be useful for everyone, and your use should be subject to the following pros and cons:
 
