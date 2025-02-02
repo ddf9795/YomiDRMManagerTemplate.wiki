@@ -1,3 +1,5 @@
+Previous: [[Preparing MongoDB|Preparing-MongoDB]] | Next: [[Preparing Heroku|Preparing-Heroku]]
+
 1. If you have not already, fork this GitHub repository for personal use. Also install Git Bash on your machine if you haven't already.
 2. Open Git Bash in your forked repository's root folder, and run the command `npm install`. This will install the necessary Node.js modules needed for your web app for local testing.
 3. Open your fork's folder in your editor of choice. I will be using **VS Code,** but anything works. Navigate to the `web-api` folder.
@@ -42,4 +44,4 @@ function getModel(charname) {
 
 **You have completed the Web API setup.**
 
-Previous: [[Preparing MongoDB|Preparing-MongoDB]] | Next: TBA
+Previous: [[Preparing MongoDB|Preparing-MongoDB]] | Next: [[Preparing Heroku|Preparing-Heroku]]
